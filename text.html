@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta
+        name="description"
+        content="Explore my portfolio of software development projects, web applications, and digital solutions."
+    />
+    <meta name="theme-color" content="#0A0A0A" />
+
+    <title>Portfolio | Software Developer</title>
+
+    <!-- Tailwind CSS -->
+    <link rel="stylesheet" href="./dist/output.css" />
+
+    <!-- Font Awesome Icons -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+</head>
+
+<body class="bg-[#fafafa] antialiased">
+
+    <!-- ==================== FLOATING NAVIGATION ==================== -->
+    <header class="fixed left-1/2 top-4 z-50 w-[calc(100%-2rem)] max-w-5xl -translate-x-1/2"
+    >
+        <nav
+            aria-label="Main navigation"
+            class="grid grid-cols-[1fr_auto_1fr] items-center rounded-full border border-white/10 bg-[#111111]/90 px-2 py-2 text-white shadow-xl shadow-black/10 backdrop-blur-xl sm:px-5"
+        >
+            <!-- Left Navigation -->
+            <div class="flex items-center justify-start gap-1 sm:gap-2">
+                <a
+                    href="#about"
+                    class="rounded-full px-2 py-2 text-xs text-white/60 transition hover:bg-white/10 hover:text-white sm:px-4 sm:text-sm"
+                >
+                    About
+                </a>
+
+                <a
+                    href="#services"
+                    class="hidden rounded-full px-2 py-2 text-xs text-white/60 transition hover:bg-white/10 hover:text-white sm:block sm:px-4 sm:text-sm"
+                >
+                    Services
+                </a>
+            </div>
+
+            <!-- Center Logo -->
+            <a
+                href="#home"
+                aria-label="Go to homepage"
+                class="flex h-10 w-10 items-center justify-center rounded-full bg-white text-lg font-bold text-black transition hover:scale-105 sm:h-12 sm:w-12"
+            >
+                T.
+            </a>
+
+            <!-- Right Navigation -->
+            <div class="flex items-center justify-end gap-1 sm:gap-2">
+                <a
+                    href="#projects"
+                    class="rounded-full px-2 py-2 text-xs text-white/60 transition hover:bg-white/10 hover:text-white sm:px-4 sm:text-sm"
+                >
+                    Projects
+                </a>
+
+                <a
+                    href="#contact"
+                    class="hidden rounded-full px-2 py-2 text-xs text-white/60 transition hover:bg-white/10 hover:text-white sm:block sm:px-4 sm:text-sm"
+                >
+                    Contact
+                </a>
+            </div>
+        </nav>
+    </header>
+
+
+    <!-- ==================== HERO SECTION ==================== -->
+    <main>
+        <!-- ==================== HERO SECTION ==================== -->
+<section
+    id="home"
+    class="relative min-h-screen overflow-hidden rounded-b-[60px] bg-[#0A0A0A] px-6 pb-16 pt-32 text-white sm:rounded-b-[80px] sm:px-10 sm:pt-36 lg:rounded-b-[98px] lg:px-16 lg:pt-40"
+>
+    <div class="relative z-10 mx-auto max-w-7xl">
+
+        <!-- Introduction Label -->
+        <div class="mb-6 flex items-center justify-center gap-3">
+            <span class="h-px w-8 bg-white/30"></span>
+            <p class="text-xs font-medium uppercase tracking-[0.3em] text-white/50 sm:text-sm">
+                Software Developer
+            </p>
+            <span class="h-px w-8 bg-white/30"></span>
+        </div>
+
+        <!-- Main Heading -->
+        <h1
+            class="mx-auto max-w-6xl text-center text-4xl font-medium leading-[1.1] tracking-tight sm:text-6xl md:text-7xl lg:text-8xl"
+        >
+            Hi, I'm Teddy.
+            <br class="hidden sm:block" />
+
+            I build
+            <span class="text-white/50">innovative</span>
+            digital solutions.
+        </h1>
+
+        <!-- Supporting Text -->
+        <p class="mx-auto mt-6 max-w-2xl text-center text-base leading-relaxed text-white/60 sm:text-lg md:text-xl">
+            I develop web applications and software that solve real-world
+            problems, streamline workflows, and help businesses work smarter.
+        </p>
+
+        <!-- Call to Action -->
+        <div class="mt-8 flex flex-wrap justify-center gap-4">
+            <a
+                href="#projects"
+                class="inline-flex items-center gap-3 rounded-full bg-white px-6 py-3 font-medium text-[#d95a5a] transition hover:bg-neutral-200"
+            >
+                Explore my work
+                <i class="fa-solid fa-arrow-up-right-from-square text-sm" aria-hidden="true"></i>
+            </a>
+
+            <a
+                href="#contact"
+                class="inline-flex items-center gap-3 rounded-full border border-white/20 px-6 py-3 font-medium text-white transition hover:border-white/40 hover:bg-white/10"
+            >
+                Let's talk
+                <i class="fa-regular fa-envelope text-sm" aria-hidden="true"></i>
+            </a>
+        </div>
+
+        <!-- Profile and Technology Stack -->
+        <div
+            class="mt-16 grid grid-cols-1 items-center gap-10 border-t border-white/15 pt-10 md:mt-20 md:grid-cols-3 md:gap-8 lg:gap-12"
+        >
+
+            <!-- Left: Developer Introduction -->
+            <div class="order-2 md:order-1">
+                <p class="text-xs font-medium uppercase tracking-[0.25em] text-white/40">
+                    What I Do
+                </p>
+
+                <p class="mt-4 max-w-sm text-base leading-relaxed text-white/70 sm:text-lg">
+                    From frontend interfaces to backend systems, I turn ideas
+                    into functional, user-focused digital experiences.
+                </p>
+
+                <!-- Availability -->
+                <div class="mt-6 flex items-center gap-3">
+                    <span class="relative flex h-2.5 w-2.5" aria-hidden="true">
+                        <span class="absolute inline-flex h-full w-full animate-ping rounded-full bg-green-400 opacity-75"></span>
+                        <span class="relative inline-flex h-2.5 w-2.5 rounded-full bg-green-500"></span>
+                    </span>
+
+                    <span class="text-sm text-white/60">
+                        Building real-world projects
+                    </span>
+                </div>
+            </div>
+
+            <!-- Center: Profile Image -->
+            <div class="order-1 flex justify-center md:order-2">
+                <div
+                    class="relative h-72 w-56 overflow-hidden rounded-t-full bg-white/5 ring-1 ring-white/10 sm:h-80 sm:w-64 lg:h-96 lg:w-72"
+                >
+                    <img
+                        src="assets/images/personal-image.jpg"
+                        alt="Portrait of Teddy, software developer"
+                        class="h-full w-full object-cover object-center"
+                        fetchpriority="high"
+                    />
+                </div>
+            </div>
+
+            <!-- Right: Technology Stack -->
+            <div id="services" class="order-3 md:justify-self-end">
+                <div class="w-full max-w-sm">
+
+                    <!-- Stack Heading -->
+                    <div class="mb-5 flex items-center justify-between">
+                        <p class="text-xs font-medium uppercase tracking-[0.25em] text-white/40">
+                            My Tech Stack
+                        </p>
+
+                        <i class="fa-solid fa-code text-white/40" aria-hidden="true"></i>
+                    </div>
+
+                    <!-- Technology Badges -->
+                    <div class="flex flex-wrap gap-2.5">
+
+                        <span class="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.04] px-3.5 py-2.5 text-sm text-white/80 transition hover:border-white/20 hover:bg-white/10">
+                            <i class="fa-brands fa-html5 text-orange-400" aria-hidden="true"></i>
+                            HTML
+                        </span>
+
+                        <span class="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.04] px-3.5 py-2.5 text-sm text-white/80 transition hover:border-white/20 hover:bg-white/10">
+                            <i class="fa-brands fa-css3-alt text-blue-400" aria-hidden="true"></i>
+                            CSS
+                        </span>
+
+                        <span class="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.04] px-3.5 py-2.5 text-sm text-white/80 transition hover:border-white/20 hover:bg-white/10">
+                            <i class="fa-brands fa-js text-yellow-400" aria-hidden="true"></i>
+                            JavaScript
+                        </span>
+
+                        <span class="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.04] px-3.5 py-2.5 text-sm text-white/80 transition hover:border-white/20 hover:bg-white/10">
+                            <i class="fa-brands fa-react text-cyan-400" aria-hidden="true"></i>
+                            React
+                        </span>
+
+                        <span class="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.04] px-3.5 py-2.5 text-sm text-white/80 transition hover:border-white/20 hover:bg-white/10">
+                            <i class="fa-solid fa-n text-white" aria-hidden="true"></i>
+                            Next.js
+                        </span>
+
+                        <span class="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.04] px-3.5 py-2.5 text-sm text-white/80 transition hover:border-white/20 hover:bg-white/10">
+                            <i class="fa-solid fa-wind text-cyan-300" aria-hidden="true"></i>
+                            Tailwind CSS
+                        </span>
+
+                        <span class="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.04] px-3.5 py-2.5 text-sm text-white/80 transition hover:border-white/20 hover:bg-white/10">
+                            <i class="fa-brands fa-node-js text-green-400" aria-hidden="true"></i>
+                            Node.js
+                        </span>
+
+                        <span class="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.04] px-3.5 py-2.5 text-sm text-white/80 transition hover:border-white/20 hover:bg-white/10">
+                            <i class="fa-solid fa-server text-white/70" aria-hidden="true"></i>
+                            Express.js
+                        </span>
+
+                        <span class="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.04] px-3.5 py-2.5 text-sm text-white/80 transition hover:border-white/20 hover:bg-white/10">
+                            <i class="fa-solid fa-database text-sky-400" aria-hidden="true"></i>
+                            PostgreSQL
+                        </span>
+
+                    </div>
+
+                    <!-- Additional Technologies -->
+                    <p class="mt-5 text-xs leading-relaxed text-white/40">
+                        Also familiar with MongoDB, MySQL, Git and GitHub.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Decorative Elements -->
+    <div
+        aria-hidden="true"
+        class="pointer-events-none absolute -bottom-24 -right-16 h-64 w-64 rounded-full border border-white/10 sm:h-80 sm:w-80 lg:h-96 lg:w-96"
+    ></div>
+
+    <div
+        aria-hidden="true"
+        class="pointer-events-none absolute -bottom-16 -right-8 h-40 w-40 rounded-full border border-white/5 sm:h-56 sm:w-56"
+    ></div>
+</section>
+
+
+        <!-- ==================== PROJECTS PLACEHOLDER ==================== -->
+        <section
+            id="projects"
+            class="mx-auto max-w-7xl px-6 py-24 sm:px-10 lg:px-16"
+        >
+            <p
+                class="text-sm font-medium uppercase tracking-[0.25em] text-neutral-500"
+            >
+                Selected Work
+            </p>
+
+            <h2
+                class="mt-4 text-3xl font-medium tracking-tight text-neutral-900 sm:text-5xl"
+            >
+                Projects that solve real problems.
+            </h2>
+
+            <p class="mt-4 max-w-2xl leading-relaxed text-neutral-600">
+                Explore a selection of applications and digital solutions
+                I've been building.
+            </p>
+
+            <!-- Add your project cards here -->
+        </section>
+
+
+        <!-- ==================== CONTACT PLACEHOLDER ==================== -->
+        <section
+            id="contact"
+            class="mx-auto max-w-7xl px-6 py-20 sm:px-10 lg:px-16"
+        >
+            <div
+                class="rounded-3xl bg-[#0A0A0A] px-6 py-12 text-white sm:px-12 sm:py-16"
+            >
+                <p
+                    class="text-xs font-medium uppercase tracking-[0.25em] text-white/50"
+                >
+                    Get in Touch
+                </p>
+
+                <h2
+                    class="mt-4 max-w-2xl text-3xl font-medium tracking-tight sm:text-5xl"
+                >
+                    Have an idea? Let's build something meaningful.
+                </h2>
+
+                <a
+                    href="mailto:your-email@example.com"
+                    class="mt-8 inline-flex items-center gap-3 rounded-full bg-white px-6 py-3 font-medium text-black transition hover:bg-neutral-200"
+                >
+                    Contact me
+
+                    <i
+                        class="fa-solid fa-arrow-up-right-from-square"
+                        aria-hidden="true"
+                    ></i>
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+</body>
+</html>

@@ -1,0 +1,472 @@
+/* ==========================================
+   GOOGLE FONTS
+========================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+@import "tailwindcss";
+
+
+/* ==========================================
+   THEME CONFIGURATION
+========================================== */
+
+@theme {
+  --color-accent: #9FFB52;
+  --color-accent-hover: #8BE640;
+}
+
+
+/* ==========================================
+   GLOBAL STYLES
+========================================== */
+
+* {
+  font-family: "Montserrat", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 100px;
+}
+
+/* Firefox */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #9FFB52 #0A0A0A;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+  background: #0A0A0A;
+}
+
+/* Thumb */
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(
+    180deg,
+    #9FFB52,
+    #8BE640
+  );
+  border-radius: 20px;
+  border: 2px solid #0A0A0A;
+}
+
+/* Hover animation */
+::-webkit-scrollbar-thumb:hover {
+  background: #ffffff;
+}
+
+/* Firefox */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #9FFB52 #0A0A0A;
+}
+
+/* ==========================================
+   MARQUEE TEXT
+========================================== */
+
+.marquee-content span:not(.marquee-dot) {
+  white-space: nowrap;
+  font-size: clamp(1rem, 2vw, 1.5rem);
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  color: white;
+}
+
+
+/* Front banner text */
+
+.bg-accent .marquee-content span:not(.marquee-dot) {
+  color: black;
+}
+
+
+/* Separators */
+
+.marquee-dot {
+  width: 6px;
+  height: 6px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: currentColor;
+  opacity: 0.5;
+}
+
+.bg-accent .marquee-dot {
+  background: black;
+}
+
+
+/* ==========================================
+   MARQUEE ANIMATION
+========================================== */
+
+.marquee-track {
+  animation: marquee-slide 25s linear infinite;
+}
+
+
+/* Reverse direction */
+
+.marquee-reverse {
+  animation-direction: reverse;
+  animation-duration: 32s;
+}
+
+
+/* Pause on hover */
+
+section:hover .marquee-track {
+  animation-play-state: paused;
+}
+
+
+/* Seamless movement */
+
+@keyframes marquee-slide {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+
+/* ==========================================
+   PORTFOLIO KEYFRAME ANIMATIONS
+========================================== */
+
+
+/* Fade down */
+
+@keyframes fadeDown {
+  from {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+/* Fade up */
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+/* Fade left */
+
+@keyframes fadeLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-40px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+
+/* Fade right */
+
+@keyframes fadeRight {
+  from {
+    opacity: 0;
+    transform: translateX(40px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+
+/* Zoom */
+
+@keyframes zoomIn {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+
+/* Animation classes */
+
+.animate-fade-down {
+  animation: fadeDown 0.8s ease-out both;
+}
+
+.animate-fade-up {
+  animation: fadeUp 0.8s ease-out both;
+}
+
+.animate-fade-left {
+  animation: fadeLeft 0.8s ease-out both;
+}
+
+.animate-fade-right {
+  animation: fadeRight 0.8s ease-out both;
+}
+
+.animate-zoom {
+  animation: zoomIn 0.8s ease-out both;
+}
+
+
+/* Animation delays */
+
+.delay-100 {
+  animation-delay: 100ms;
+}
+
+.delay-200 {
+  animation-delay: 200ms;
+}
+
+.delay-300 {
+  animation-delay: 300ms;
+}
+
+.delay-400 {
+  animation-delay: 400ms;
+}
+
+.delay-500 {
+  animation-delay: 500ms;
+}
+
+
+/* ==========================================
+   SCROLL-TRIGGERED ANIMATIONS
+========================================== */
+
+
+/* Fade up */
+
+@keyframes scrollFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(70px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+/* Fade left */
+
+@keyframes scrollFadeLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-60px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+
+/* Fade right */
+
+@keyframes scrollFadeRight {
+  from {
+    opacity: 0;
+    transform: translateX(60px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+
+/* Zoom */
+
+@keyframes scrollZoom {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+
+/* ==========================================
+   SCROLL ANIMATION CLASSES
+========================================== */
+
+/*
+   Default:
+   Content remains visible in browsers
+   that do not support scroll-driven animations.
+*/
+
+.scroll-fade-up,
+.scroll-fade-left,
+.scroll-fade-right,
+.scroll-zoom {
+  opacity: 1;
+  transform: none;
+}
+
+
+/*
+   Scroll-driven animations:
+   Activated only when supported.
+*/
+
+@supports (animation-timeline: view()) {
+
+  .scroll-fade-up {
+    animation: scrollFadeUp linear both;
+    animation-timeline: view();
+    animation-range: entry 0% cover 30%;
+  }
+
+  .scroll-fade-left {
+    animation: scrollFadeLeft linear both;
+    animation-timeline: view();
+    animation-range: entry 0% cover 30%;
+  }
+
+  .scroll-fade-right {
+    animation: scrollFadeRight linear both;
+    animation-timeline: view();
+    animation-range: entry 0% cover 30%;
+  }
+
+  .scroll-zoom {
+    animation: scrollZoom linear both;
+    animation-timeline: view();
+    animation-range: entry 0% cover 30%;
+  }
+
+}
+
+
+@supports (animation-timeline: view()) {
+
+  .project-card:nth-child(1) {
+    animation-delay: 0ms;
+  }
+
+  .project-card:nth-child(2) {
+    animation-delay: 100ms;
+  }
+
+  .project-card:nth-child(3) {
+    animation-delay: 200ms;
+  }
+
+  .project-card:nth-child(4) {
+    animation-delay: 300ms;
+  }
+
+}
+
+
+
+@keyframes backgroundParallax {
+  from {
+    transform: translateY(-5%);
+  }
+
+  to {
+    transform: translateY(5%);
+  }
+}
+
+@supports (animation-timeline: scroll()) {
+  .parallax-bg {
+    animation: backgroundParallax linear both;
+    animation-timeline: scroll(root);
+  }
+}
+
+/* ==========================================
+   ACCESSIBILITY
+========================================== */
+
+
+
+@media (prefers-reduced-motion: reduce) {
+
+  html {
+    scroll-behavior: auto;
+  }
+
+  .marquee-track,
+  .animate-fade-down,
+  .animate-fade-up,
+  .animate-fade-left,
+  .animate-fade-right,
+  .animate-zoom,
+  .scroll-fade-up,
+  .scroll-fade-left,
+  .scroll-fade-right,
+  .scroll-zoom {
+    animation: none !important;
+    opacity: 1;
+    transform: none;
+  }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+  }
+
+  .scroll-fade-up,
+  .scroll-fade-left,
+  .scroll-fade-right,
+  .scroll-zoom {
+    opacity: 1;
+    transform: none;
+  }
+}
