@@ -91,7 +91,7 @@
   </style>
 </head>
 
-<body class="bg-[#fafafa]">
+<body class="min-h-screen overflow-x-hidden bg-[#fafafa]">
 
   <!-- CUSTOM CURSOR -->
 
@@ -122,7 +122,7 @@
 
   <header
     id="main-header"
-    class="fixed left-1/2 top-4 z-50 flex w-[calc(100%-2rem)] max-w-5xl -translate-x-1/2 items-center justify-between transition-opacity duration-300">
+    class="fixed left-1/2 top-4 z-50 flex -translate-x-1/2 items-center justify-between transition-opacity duration-300 max-w-5xl">
 
     <nav
       aria-label="Main navigation"
@@ -170,7 +170,7 @@
 
     <section
       id="home"
-      class="relative z-10 animate-fade-down delay-200 min-h-screen overflow-hidden rounded-b-[60px] bg-[#0A0A0A] px-6 pb-16 pt-32 text-white sm:rounded-b-[80px] sm:px-10 sm:pt-36 lg:rounded-b-[98px] lg:px-16 lg:pt-40">
+      class="relative z-10 animate-fade-down delay-200 sm:min-h-screen overflow-hidden rounded-b-[60px] bg-[#0A0A0A] px-6 pb-16 pt-32 text-white sm:rounded-b-[80px] sm:px-10 sm:pt-36 lg:rounded-b-[98px] lg:px-16 lg:pt-40">
 
       <!-- Background glow -->
 
@@ -278,13 +278,13 @@
 
     <!-- ==================== SKILLS MARQUEE ==================== -->
 
-    <section class="relative isolate mt-20 overflow-hidden py-20">
+    <section class="relative isolate mt-10 md:mt-20 overflow-hidden py-10 md:py-20">
 
       <!-- Back banner -->
 
       <div
         aria-hidden="true"
-        class="absolute left-1/2 top-1/2 w-[115%] -translate-x-1/2 -translate-y-1/2 rotate-3 bg-neutral-900 py-5">
+        class="absolute left-2.5 top-2.5 md:left-1/2 md:top-1/2 w-[115%] -translate-x-1/2 -translate-y-1/2 rotate-3 bg-neutral-900 py-5">
 
         <div class="marquee-track marquee-reverse flex w-max items-center gap-10 sm:gap-14">
 
@@ -332,6 +332,8 @@
             <span class="marquee-dot"></span>
             <span>UI/UX DESIGN</span>
             <span class="marquee-dot"></span>
+            <span>SOFTWARE</span>
+            <span class="marquee-dot"></span>
           </div>
 
           <div
@@ -344,6 +346,8 @@
             <span>SOFTWARE</span>
             <span class="marquee-dot"></span>
             <span>UI/UX DESIGN</span>
+            <span class="marquee-dot"></span>
+            <span>SOFTWARE</span>
             <span class="marquee-dot"></span>
           </div>
 
