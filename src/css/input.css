@@ -470,3 +470,42 @@ section:hover .marquee-track {
     transform: none;
   }
 }
+
+/* Custom cursor: desktop and laptop only */
+
+    @media (hover: hover) and (pointer: fine) {
+      body {
+        cursor: none;
+      }
+
+      a,
+      button,
+      input,
+      textarea {
+        cursor: none;
+      }
+
+      .cursor-dot,
+      .cursor-outline {
+        display: block;
+      }
+    }
+
+    @media (hover: none), (pointer: coarse) {
+      .cursor-dot,
+      .cursor-outline {
+        display: none;
+      }
+
+      body {
+        cursor: auto;
+      }
+    }
+
+    /* Accessibility */
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+    }

@@ -64,6 +64,25 @@ const projects = [
     live: "https://ackstphillipschurch.vercel.app/",
     featured: true,
   },
+  {
+    id: 5,
+    name: "Webo Dental",
+    category: "Dental Website",
+    description:
+      "Webo Dental Clinic is a modern, patient‑friendly website designed to make booking dental services simple and stress‑free. Built with a clean Tailwind CSS layout",
+    technologies: [
+      "HTML",
+      "Tailwind CSS",
+      "JavaScript",
+      "EJS",
+      "Express.js",
+    ],
+    screenshot: "/assets/images/projects/webo-dental.png",
+    theme: "dental",
+    github: "https://github.com/Teddy-1001",
+    live: "https://webo-dental.vercel.app/",
+    featured: true,
+  }
 ];
 
 
@@ -577,7 +596,7 @@ function renderFilters() {
           class="rounded-full border px-5 py-2.5 text-sm font-medium transition-all duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-[#0A0A0A] ${
             isActive
               ? "border-neutral-900 bg-neutral-900 text-white"
-              : "border-neutral-200 bg-white text-neutral-600 hover:border-neutral-900 hover:text-neutral-900"
+              : "border-neutral-200 bg-gray-900 text-neutral-100 hover:border-neutral-300 hover:text-neutral-200"
           }"
           aria-pressed="${isActive}"
         >
